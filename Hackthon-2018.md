@@ -3,9 +3,10 @@ ________________________________________________________________________________
 <h5>Contributors:</h5>
 <b>Team name :Warriors - HomeAI-1-Voice Assistant</b>
 <br>
-1. Pragathi Thammaneni (27)<br>
-2. Sridevi Mallipudi (14)<br>
-3. Jyoti Munde (18)<br>
+1. Pragathi Thammaneni 
+2. Sridevi Mallipudi 
+3. Jyoti Munde 
+4. Kishan Koushik 
 ______________________________________________________________________________________________________
 <h4>Introduction:</h4>
 A voice assistant is a software agent that can perform tasks or services for an individual.The original idea came from Cortana, Siri and other Artificial Intelligence.<br>
